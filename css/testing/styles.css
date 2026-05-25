@@ -1,0 +1,39 @@
+.form_class{
+  display: grid;
+  grid-template-columns: 100%;
+  margin: 1rem auto;
+  border-radius: 10px;
+  gap: 1rem;
+  max-width: 800px;
+  padding:1rem;
+  box-shadow: 0 8px 16px rgb(0,0,0,2);
+  
+
+}
+.form_group{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:1rem;
+  
+}
+.form_input{
+  border: 1px solid green;
+  padding: 0.5rem;
+  border-radius: 10px;
+  max-width: 100%;
+}
+.btn{
+  border: 1px solid green;
+  transition: 0.3s;
+  border-radius: 10px;
+  padding:1rem;
+}
+.btn:hover{
+  background-color: green;
+  color:#f0f0f0;
+ 
+}
+.form_input.textarea{
+  resize: none;
+  max-width: 200px;
+}

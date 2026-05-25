@@ -1,0 +1,968 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Triodion&display=swap');
+*{
+  list-style: none;
+  margin:0;
+  padding:0;
+  border:none;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+
+
+}
+:root{
+  --main-color:green;
+}
+
+/* ............................Header............................................. */
+header{
+  display: flex;
+  position:sticky;
+  top:0;
+  justify-content: space-between;
+  z-index: 100;
+  box-shadow: 0 6px 12px rgba(5, 146, 33, 0.2);
+  background-color: #fff;
+  text-align: center;
+  
+
+}
+.logo{
+  width:150px;
+  height:150px;
+}
+.logo img{
+  width:100%;
+  height: 100%;
+  object-fit:contain;
+}
+.plant_list{
+  display:flex;
+ align-items:center;
+  gap:2rem;
+}
+.icon_list{
+   display:flex;
+  padding:3rem;
+  gap:2rem;
+
+}
+.plant_link{
+  padding:10px;
+  background-color:var(--main-color);
+  color:#fff;
+  text-transform: capitalize;
+  transition:0.3s;
+  border-radius: 10px;
+}
+.plant_link:hover{
+  background-color: darkgreen;
+  
+}
+.icon_item{
+  width:3rem;
+  height:3rem;
+  line-height: 3rem;
+  /*text-align:center;*/
+  border: 1px solid var(--main-color);
+  background:var(--main-color);
+  cursor: pointer;
+  border-radius:50%;
+  
+}
+.icon_link{
+  color:#fff;
+}
+.icon_item:hover{
+  background-color: darkgreen;
+  .icon_link{
+    color:red;
+    
+  }
+ 
+}
+
+.icon_button{
+  padding:5px ;
+  border:2px solid var(--main-color)!important;
+  background-color:#fff !important;
+  color:var(--main-color) !important;
+  border-radius: 5px; 
+}
+.btn_item{
+  padding-top: 0.5rem;
+}
+
+
+/* .....................footer................................... */
+
+
+
+footer{
+
+  display: grid;
+  margin-bottom: 2rem;
+  margin-left: 5rem;
+  grid-template-columns: repeat(4,1fr);
+  gap:3rem;
+}
+
+.footer_link,.social_link{
+  color:darkgreen;
+
+}
+.footer_list,.social_list{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.footer_title{
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+
+}
+.footer_link:hover{
+  padding-left: 0.5rem;
+  color:var(--main-color);
+  letter-spacing: 2px;
+  transition: 0.3s;
+  /*word-spacing: 2px;*/
+}
+/* .....................Home.............................. */
+
+.home_container {
+  display:grid;
+  align-items: center;
+  overflow: hidden;
+  margin:0.5rem 3rem;
+  padding: 20px;
+  box-shadow:0 8px 16px var(--main-color) ;
+  background-color: rgb(61, 235, 61);
+  transition: transform 0.3s ease;
+  grid-template-columns:repeat(2,1fr);
+  max-width: 1600px;
+  border-radius: 10px;
+  
+}
+/*.home_container:hover{
+  transform:scale(1.1);
+}*/
+
+.home_subtitle,
+.home_description1,.home_description2 {
+  font-size: large;
+  
+}
+.home_description2{
+  margin-bottom: 1rem;
+}
+.home_subtitle,.home_title{
+  color:var(--main-color);
+}
+.home_subtitle {
+  display: block;
+  margin-bottom: 1rem;
+
+  font-weight: var(--weight-600);
+}
+.home_p{
+  color:rgb(71, 111, 11);
+}
+.home_img {
+  width: 100%;
+  justify-self: flex-end;
+}
+ 
+.btn{
+  padding: 0.5rem;
+border: 1px solid var(--main-color);
+background: var(--main-color);
+color:#fff;
+font-size: 0.7rem;
+font-weight: bold;
+cursor:pointer;
+transition: 0.3s;
+border-radius: 10px;
+
+}
+.btn:hover{
+  background-color: #fff;
+  color:#000;
+  
+ 
+
+}
+/* ......................section2................... */
+.home_containerslide {
+   align-items: center;
+  margin:0 3rem 1rem 3rem;
+  padding: 15px;
+  box-shadow:0 8px 16px var(--main-color) ;
+  background-color:#f6efef;
+   max-width: 1600px;
+  border-radius: 10px;
+  
+  
+  
+}
+.plant_border{
+  border:1px solid var(--main-color) !important;
+  gap:0.5rem;
+}
+
+.slider_image{
+  width:100% !important;
+  height:20rem !important;
+  overflow: hidden;
+  
+ 
+}
+.slider_img{
+  width:100%;
+  height:100%;
+  object-fit: contain;
+   border-radius: 10px;
+}
+.plant_caption{
+  display:flex;
+  flex-direction: column;
+  padding:0.5rem 30rem;
+  gap:0.3rem;
+}
+.plant_caption h1{
+  font-size: 1.1rem;
+}
+.plant_caption p{
+  color:var(--main-color);
+}
+/* .............................Shop Page............................ */
+.plant_container{
+  display: grid;
+  margin: 1rem;
+  grid-template-columns: repeat(3,1fr);
+  gap: 0.5rem;
+  
+}
+.page_title{
+  font-size: 2rem;
+  text-align: center;
+}
+.shop_item{
+  padding: 2rem;
+  border: 1px solid var(--main-color);
+  box-shadow: 0 8px 16px rgb(3, 88, 3) ;
+  border-radius: 10px;
+}
+.shop_image{
+  position:relative;
+  width:100%;
+  height:20rem;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+}
+.shop_img,.hover_img{
+  position:absolute;
+  width:100%;
+  height:100%;
+  transition: 0.3s ease-in-out;
+  object-fit: contain;
+  
+}
+.shop_image:hover .shop_img{
+  transform: scale(1.1);
+  opacity: 0;
+}
+.hover_img{
+  opacity:0;
+}
+.shop_image:hover .hover_img{
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.shop_data{
+  display: flex;
+  position:relative;
+  flex-direction: column;
+  gap:0.5rem;
+}
+.shop_price span,.shop_remark{
+  color: var(--main-color);
+}
+
+.shop_desc{
+  display:-webkit-box;
+    line-height: 3;
+    overflow: hidden;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.cart_icon{
+  position: absolute;
+  top: 10px;
+  right: 5px;
+  width:3rem;
+  height: 3rem;
+  line-height: 3rem;
+  border: 1px solid var(--main-color);
+  background-color: #f0f0f0;
+  color: var(--main-color);
+  text-align: center;
+  transition: 0.3s;
+  border-radius: 50%;
+
+}
+.cart_icon:hover{
+  background-color: var(--main-color);
+  color: #f0f0f0;
+  transform:rotate(360deg);
+}
+
+.scroll_to_top{
+  padding: 0.5rem;
+  line-height:3rem;
+  text-align: center;
+  border: 1px solid var(--main-color);
+  background:#f0f0f0;
+  color:var(--main-color);
+  border-radius:50%;
+  position: fixed;
+  bottom: 40px;
+  right: 20px;
+
+}
+html,body{
+  scroll-behavior: smooth;
+}
+
+/* ................PlantCare Page....................... */
+/*.plant_care{
+  max-width: 1600px;
+  background-image: url('../img/plantcare.jpg');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}*/
+/*.plant_care{
+  position:absolute;
+  width: 100%;
+  height:100%;
+  top:0;
+  right:0;
+  bottom:0;
+  left: 0;
+  backdrop-filter: blur(10px);
+  background: transparent;
+}*/
+.plant_care{
+  display:grid;
+  align-items: center;
+  overflow: hidden;
+  margin:0.5rem 3rem;
+  box-shadow:0 8px 16px var(--main-color) ;
+  grid-template-columns:repeat(2,1fr);
+  border-radius: 10px;
+  
+}
+.care_image{
+  width: 100%;
+  height: 30rem;
+}
+.care_img {
+  width: 100%;
+  height:100%;
+  justify-self: flex-end;
+}
+.care_content{
+  display: flex;
+  flex-direction: column;
+  margin-right: 1rem;
+  margin-left: 1rem;
+  gap:0.5rem;
+}
+.care_title{
+  color:var(--main-color);
+  text-align: center;
+}
+.care_desc{
+  color: var(--main-color);
+  font-size: 1rem;
+  font-weight: bold;
+  font-style: oblique;
+}
+/* .................ContactPage........................ */
+.form_class{
+  display: grid;
+  margin: 1rem auto;
+  padding: 1rem;
+  box-shadow: 0 6px 12px rgb(1, 11, 1);
+  grid-template-columns: 100%;
+  max-width: 800px;
+  border-radius: 10px;
+  gap:1rem;
+ 
+ 
+ 
+}
+
+.form_input{
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--main-color);
+  max-width: 100%;
+  border-radius: 5px;
+}
+.form_input.textarea{
+  resize: none;
+  
+}
+.form_group{
+  display:grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:1rem;
+}
+.contact_class{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin:auto ;
+  text-align: center;
+  gap:0.5rem;
+
+  
+
+}
+.btn.msg{
+  width: 25%;
+}
+
+.container_main.bg{
+  padding: 1rem 0;
+  background-image: url('../img/bgimg3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  
+}
+ /* .......................AnimistaEffect.............. */
+.bounce-top {
+	-webkit-animation: bounce-top 2s both;
+	        animation: bounce-top 2s both;
+}
+/* ----------------------------------------------
+ * Generated by Animista on 2025-6-7 15:4:1
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation bounce-top
+ * ----------------------------------------
+ */
+@-webkit-keyframes bounce-top {
+  0% {
+    -webkit-transform: translateY(-45px);
+            transform: translateY(-45px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+    opacity: 1;
+  }
+  24% {
+    opacity: 1;
+  }
+  40% {
+    -webkit-transform: translateY(-24px);
+            transform: translateY(-24px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  65% {
+    -webkit-transform: translateY(-12px);
+            transform: translateY(-12px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  82% {
+    -webkit-transform: translateY(-6px);
+            transform: translateY(-6px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  93% {
+    -webkit-transform: translateY(-4px);
+            transform: translateY(-4px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  25%,
+  55%,
+  75%,
+  87% {
+    -webkit-transform: translateY(0px);
+            transform: translateY(0px);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  100% {
+    -webkit-transform: translateY(0px);
+            transform: translateY(0px);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+    opacity: 1;
+  }
+}
+@keyframes bounce-top {
+  0% {
+    -webkit-transform: translateY(-45px);
+            transform: translateY(-45px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+    opacity: 1;
+  }
+  24% {
+    opacity: 1;
+  }
+  40% {
+    -webkit-transform: translateY(-24px);
+            transform: translateY(-24px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  65% {
+    -webkit-transform: translateY(-12px);
+            transform: translateY(-12px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  82% {
+    -webkit-transform: translateY(-6px);
+            transform: translateY(-6px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  93% {
+    -webkit-transform: translateY(-4px);
+            transform: translateY(-4px);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  25%,
+  55%,
+  75%,
+  87% {
+    -webkit-transform: translateY(0px);
+            transform: translateY(0px);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  100% {
+    -webkit-transform: translateY(0px);
+            transform: translateY(0px);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+    opacity: 1;
+  }
+}
+.text-focus-in {
+	-webkit-animation: text-focus-in 2s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+	        animation: text-focus-in 2s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+}
+/* ----------------------------------------------
+ * Generated by Animista on 2025-6-7 15:10:0
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation text-focus-in
+ * ----------------------------------------
+ */
+@-webkit-keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+@keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+.flip-2-ver-right-fwd {
+	-webkit-animation: flip-2-ver-right-fwd 1s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+	        animation: flip-2-ver-right-fwd 1s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+}
+/* ----------------------------------------------
+ * Generated by Animista on 2025-6-7 15:50:52
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation flip-2-ver-right-fwd
+ * ----------------------------------------
+ */
+ /* ....................HomePage-effect...................... */
+.scale-in-bl {
+	-webkit-animation: scale-in-bl 2.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+	        animation: scale-in-bl 2.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+/* ----------------------------------------------
+ * Generated by Animista on 2025-6-7 15:56:30
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation scale-in-bl
+ * ----------------------------------------
+ */
+@-webkit-keyframes scale-in-bl {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 1;
+  }
+}
+@keyframes scale-in-bl {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: 0% 100%;
+            transform-origin: 0% 100%;
+    opacity: 1;
+  }
+}
+
+/* ................Media Query-1024...................... */
+@media(max-width:1024px){
+  .home_container {
+  max-width: 1200px;
+  
+}
+
+
+
+
+.home_containerslide {
+   max-width: 1000px;
+  }
+  .plant_care{
+  
+  margin:0.5rem 1rem;
+  box-shadow:0 6px 12px var(--main-color) ;
+  
+  
+}
+.care_image{
+  width: 100%;
+  height: 30rem;
+}
+
+.care_content{
+  gap:0.2rem;
+}
+.btn.media{
+  margin-bottom: 2rem;
+}
+.form_class{
+  
+  margin: 0.5rem auto;
+  padding: 0.5rem;
+  max-width: 800px;
+  border-radius: 10px;
+  gap:0.5rem;
+}
+}
+/* ...............MediaQuery-768........................ */
+@media(max-width:768px){
+  .plant_link{
+    display: none;
+  }
+
+  .home_container {
+  max-width: 1200px;
+  
+}
+
+
+
+
+.home_containerslide {
+   max-width: 1200px;
+  }
+  .home_subtitle,
+.home_description1,.home_description2 {
+  font-size: medium;
+  
+}
+.plant_caption{
+  
+  padding:1rem 15rem;
+  gap:0.3rem;
+}
+
+
+  .plant_container{
+  margin: 1rem;
+ 
+  grid-template-columns: repeat(2,1fr);
+  gap: 0.5rem;
+  
+}
+.page_title{
+  font-size: 1.5rem;
+  margin-top: 1rem;
+ 
+}
+.shop_item{
+  padding: 1rem;
+  border: 1px solid var(--main-color);
+  box-shadow: 0 6px 12px rgb(3, 88, 3) ;
+  
+}
+.shop_desc{
+  
+    line-height: 1.5;
+    line-clamp: 1;
+    -webkit-line-clamp: 1;
+    
+}
+.form_class{
+  
+  max-width: 600px;
+  gap: 0.5em;
+ 
+ 
+ 
+}
+
+
+.form_group{
+  gap:0.5rem;
+}
+.contact_title{
+  margin: 0 1rem;
+}
+hrader{
+  box-shadow: none;
+}
+footer{
+margin-left: 6rem;
+  grid-template-columns: repeat(2,1fr);
+
+}
+
+
+}
+.btn.msg{
+  width: 50%;
+}
+
+/* .................MediaQuery-500...................... */
+@media(max-width:500px){
+  
+
+.plant_list{
+ display:none;
+}
+
+
+footer{
+  margin-top: 1rem;
+  margin-left: 10rem;
+  grid-template-columns: repeat(1,1fr);
+  gap:3rem;
+}
+
+.home_container {
+  margin:0.5rem 1rem;
+  padding: 10px;
+  box-shadow:0 6px 12px var(--main-color) ;
+  grid-template-columns:repeat(1,1fr);
+  gap:1rem;
+  
+}
+/*.home_container:hover{
+  transform:scale(1.1);
+}*/
+
+.home_subtitle,
+.home_description1,.home_description2 {
+  font-size: small;
+  
+}
+
+
+.home_subtitle {
+  font-weight: var(--weight-400);
+}
+
+
+.home_containerslide {
+   align-items: center;
+  margin:0 1rem;
+  box-shadow:0 6px 12px var(--main-color) ;
+  background-color:#f6efef;
+  
+  
+  
+}
+
+.slider_image{
+
+  height:15rem !important;
+  
+}
+
+.plant_caption{
+  display:flex;
+  flex-direction: column;
+  padding:0.5rem 10rem;
+  gap:0.3rem;
+}
+
+/* .............................Shop Page............................ */
+.plant_container{
+  
+  grid-template-columns: repeat(1,1fr);
+ 
+  
+}
+.page_title{
+  font-size: 1rem;
+  margin-top: 1rem;
+  
+}
+.shop_item{
+  
+  box-shadow: 0 6px 12px rgb(3, 88, 3) ;
+  border-radius: 10px;
+}
+.shop_image{
+ 
+  
+  height:15rem;
+ 
+  
+}
+
+
+
+
+.shop_desc{
+ 
+    line-height: 1.5;
+   
+    line-clamp: 1;
+    -webkit-line-clamp: 1;
+    
+}
+
+.plant_care{
+  
+  box-shadow:0 6px 12px var(--main-color) ;
+  grid-template-columns:repeat(1,1fr);
+  border-radius: 10px;
+  
+}
+.care_image{
+  
+  height: 25rem;
+}
+.care_img {
+  width: 100%;
+  height:100%;
+  justify-self: flex-end;
+}
+.care_content{
+  display: flex;
+  flex-direction: column;
+  margin:1rem;
+  gap:0.5rem;
+}
+
+
+/* .................ContactPage........................ */
+.form_class{
+  margin: 1rem auto;
+  padding: 0.5rem;
+  box-shadow: 0 4px 8px rgb(1, 11, 1);
+  grid-template-columns: 100%;
+  max-width: 400px;
+  gap:0.5rem;
+  
+ 
+ 
+ 
+}
+
+
+
+.form_group{
+ 
+  grid-template-columns: repeat(1,1fr);
+  gap:0.5rem;
+}
+.contact_class{
+  
+  gap:0.5rem;
+
+  
+
+}
+.btn.msg{
+  width: 50%;
+}
+
+
+
+  
+  
+
+
+}
+
